@@ -1,0 +1,1 @@
+This folder contains my programming lessons, exercises, code examples, and projects as I develop my programming skills.
