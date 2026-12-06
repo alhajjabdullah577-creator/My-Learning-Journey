@@ -1,7 +1,7 @@
 This folder contains my programming lessons, exercises, code examples, and projects as I develop my programming skills.
 ___________________
 ## Topics Covered
-Programming Fundamentals
+#Programming Fundamentals
 
 This section documents my first steps in learning programming.
 
